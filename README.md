@@ -1,11 +1,11 @@
 # Sawan Joshi - Portfolio
 
-Personal portfolio website showcasing my work as a Full Stack Developer.
+Personal portfolio website showcasing my work as a Software Developer.
 
 ## About Me
 
 **Junior Software Developer at Skywarden** (Dec 2026 – Present)  
-Full Stack Developer | MERN Stack | IoT & Embedded Systems | AI/ML Enthusiast
+Software Developer | MERN Stack | IoT & Embedded Systems | AI/ML Enthusiast
 
 ## Experience
 
