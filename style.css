@@ -70,6 +70,25 @@ body {
     line-height: 1.1;
     letter-spacing: -2px;
 }
+
+.hero-subtitle {
+    margin-top: 12px;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    font-weight: 500;
+    color: var(--text-main);
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+.hero-tagline {
+    margin-top: 18px;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    color: var(--text-dim);
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    max-width: 600px;
+}
+
 .accent { color: var(--accent); }
 .subtitle {
     margin-top: 15px; font-size: 1.2rem; color: var(--text-dim); font-weight: 400; letter-spacing: 1px;
