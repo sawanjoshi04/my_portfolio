@@ -740,3 +740,15 @@ transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 
 .edu-date { font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; }
 .edu-coursework { font-size: 0.85rem; line-height: 1.4; }
+
+.company-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(74, 184, 255, 0.55);
+    text-underline-offset: 3px;
+    transition: var(--transition);
+}
+.company-link:hover {
+    color: var(--accent);
+    text-decoration-color: currentColor;
+}
