@@ -4,12 +4,12 @@ Personal portfolio website showcasing my work as a Software Developer.
 
 ## About Me
 
-**Junior Software Developer at Skywarden** (Dec 2026 – Present)  
+**Junior Software Developer at Skywarden (Pagariya Group)** (Dec 2026 – Present)  
 Software Developer | MERN Stack | IoT & Embedded Systems | AI/ML Enthusiast
 
 ## Experience
 
-- **Skywarden** — Junior Software Developer (Dec 2026 – Present)
+- **Skywarden (Pagariya Group)** — Junior Software Developer (Dec 2026 – Present)
 - **Maaktek Solutions** — Full Stack Developer (Dec 2025 – Nov 2026)
 - **Maaktek Solutions** — Full Stack Developer Intern (Sep 2025 – Dec 2025)
 
